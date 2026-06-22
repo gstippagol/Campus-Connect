@@ -1,0 +1,11 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: campus-connect-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - campus_connect_data:/data/db
+
+volumes:
+  campus_connect_data:
